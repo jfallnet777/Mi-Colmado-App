@@ -1,5 +1,5 @@
 // Mi Colmado · service worker. Sube VERSION en cada entrega para que los teléfonos tomen la nueva versión.
-const VERSION = 'mi-colmado-v1';
+const VERSION = 'mi-colmado-v4';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
